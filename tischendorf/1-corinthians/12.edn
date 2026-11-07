@@ -1,0 +1,548 @@
+{:lang :ilo,
+ :book :1-corinthians,
+ :chapter 12,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z",
+  24 "2026-10-10T18:48:31.672440508Z",
+  25 "2026-10-10T18:48:31.672440508Z",
+  26 "2026-10-10T18:48:31.672440508Z",
+  27 "2026-10-10T18:48:31.672440508Z",
+  28 "2026-10-10T18:48:31.672440508Z",
+  29 "2026-10-10T18:48:31.672440508Z",
+  30 "2026-10-10T18:48:31.672440508Z",
+  31 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Περὶ" "maipapan iti"]
+   ["δὲ" "ngem"]
+   ["τῶν" "dagiti"]
+   ["πνευματικῶν," "espirituall"]
+   ["ἀδελφοί," "kabsat"]
+   ["οὐ" "saan"]
+   ["θέλω" "kayatko"]
+   ["ὑμᾶς" "kayo"]
+   ["ἀγνοεῖν." "di ammuanyo"]],
+  2
+  [["οἴδατε" "ammonyonto"]
+   ["ὅτι" "a"]
+   ["ὅτε" "idi"]
+   ["ἔθνη" "pagpagilian"]
+   ["ἦτε" "kayo idi"]
+   ["πρὸς" "iti"]
+   ["τὰ" "dagiti"]
+   ["εἴδωλα" "didiosen"]
+   ["τὰ" "dagiti"]
+   ["ἄφωνα" "awan timek"]
+   ["ὡς" "a kas"]
+   ["ἂν" "aniaman"]
+   ["ἤγεσθε" "idadakkayo"]
+   ["ἀπαγόμενοι." "maipapan"]],
+  3
+  [["διὸ" "gapuna"]
+   ["γνωρίζω" "ibagak"]
+   ["ὑμῖν" "kadakayo"]
+   ["ὅτι" "a"]
+   ["οὐδεὶς" "awan maysa"]
+   ["ἐν" "iti"]
+   ["πνεύματι" "espiritu"]
+   ["θεοῦ" "ti Dios"]
+   ["λαλῶν" "agsasao"]
+   ["λέγει," "agibalina"]
+   ["ἀνάθεμα" "sumpa"]
+   ["Ἰησοῦς," "ni Jesus"]
+   ["καὶ" "ket"]
+   ["οὐδεὶς" "awan maysa"]
+   ["δύναται" "mabalinna"]
+   ["εἰπεῖν," "ibaga"]
+   ["κύριος" "Apo"]
+   ["Ἰησοῦς," "ti Jesus"]
+   ["εἰ" "no"]
+   ["μὴ" "saan"]
+   ["ἐν" "iti"]
+   ["πνεύματι" "espiritu"]
+   ["ἁγίῳ." "nasantuan"]],
+  4
+  [["Διαιρέσεις" "Dagiti pannakabingay"]
+   ["δὲ" "ngem"]
+   ["χαρισμάτων" "dagiti grasia"]
+   ["εἰσίν," "adda"]
+   ["τὸ" "ti"]
+   ["δὲ" "ngem"]
+   ["αὐτὸ" "isu met"]
+   ["πνεῦμα·" "Espiritu"]],
+  5
+  [["καὶ" "ket"]
+   ["διαιρέσεις" "dagiti pannakabingay"]
+   ["διακονιῶν" "panagserbi"]
+   ["εἰσιν," "adda"]
+   ["καὶ" "ket"]
+   ["ὁ" "ti"]
+   ["αὐτὸς" "isu met"]
+   ["κύριος·" "Apo"]],
+  6
+  [["καὶ" "ket"]
+   ["διαιρέσεις" "dagiti pannakabingay"]
+   ["ἐνεργημάτων" "panagaramid"]
+   ["εἰσίν," "adda"]
+   ["ὁ" "ti"]
+   ["δὲ" "ngem"]
+   ["αὐτὸς" "isu met"]
+   ["θεός," "Dios"]
+   ["ὁ" "ti"]
+   ["ἐνεργῶν" "agaramid"]
+   ["τὰ" "dagiti"]
+   ["πάντα" "amin"]
+   ["ἐν" "iti"]
+   ["πᾶσιν." "amin"]],
+  7
+  [["ἑκάστῳ" "tunggal maysa"]
+   ["δὲ" "ngem"]
+   ["δίδοται" "maited"]
+   ["ἡ" "ti"]
+   ["φανέρωσις" "panangiparang"]
+   ["τοῦ" "ti"]
+   ["πνεύματος" "espiritu"]
+   ["πρὸς" "para iti"]
+   ["τὸ" "ti"]
+   ["συμφέρον." "makatulong"]],
+  8
+  [["ᾧ" "iti tunggal maysa"]
+   ["μὲν" "maysa"]
+   ["γὰρ" "ta"]
+   ["διὰ" "babaen iti"]
+   ["τοῦ" "ti"]
+   ["πνεύματος" "espiritu"]
+   ["δίδοται" "maited"]
+   ["λόγος" "sao"]
+   ["σοφίας," "kasirib"]
+   ["ἄλλῳ" "iti sabali"]
+   ["δὲ" "ngem"]
+   ["λόγος" "sao"]
+   ["γνώσεως" "ammo"]
+   ["κατὰ" "maipaset iti"]
+   ["τὸ" "ti"]
+   ["αὐτὸ" "isu met"]
+   ["πνεῦμα," "espiritu"]],
+  9
+  [["ἑτέρῳ" "iti sabali"]
+   ["πίστις" "pati"]
+   ["ἐν" "iti"]
+   ["τῷ" "ti"]
+   ["αὐτῷ" "isu met"]
+   ["πνεύματι," "espiritu"]
+   ["ἄλλῳ" "iti sabali"]
+   ["δὲ" "ngem"]
+   ["χαρίσματα" "dagiti grasia"]
+   ["ἰαμάτων" "panagay-ayo"]
+   ["ἐν" "iti"]
+   ["τῷ" "ti"]
+   ["ἑνὶ" "maysa"]
+   ["πνεύματι," "espiritu"]],
+  10
+  [["ἄλλῳ" "iti sabali"]
+   ["δὲ" "ngem"]
+   ["ἐνεργήματα" "panagaramid"]
+   ["δυνάμεων," "bileg"]
+   ["ἄλλῳ" "iti sabali"]
+   ["δὲ" "ngem"]
+   ["προφητεία," "panagpropeta"]
+   ["ἄλλῳ" "iti sabali"]
+   ["δὲ" "ngem"]
+   ["διάκρισις" "panangilasin"]
+   ["πνευμάτων," "espiritu"]
+   ["ἑτέρῳ" "iti sabali"]
+   ["γένη" "dagiti kita"]
+   ["γλωσσῶν," "pagsasao"]
+   ["ἄλλῳ" "iti sabali"]
+   ["δὲ" "ngem"]
+   ["ἑρμηνεία" "panangipatarus"]
+   ["γλωσσῶν·" "pagsasao"]],
+  11
+  [["πάντα" "amin"]
+   ["δὲ" "ngem"]
+   ["ταῦτα" "dagitoy"]
+   ["ἐνεργεῖ" "obrana"]
+   ["τὸ" "ti"]
+   ["ἓν" "maysa"]
+   ["καὶ" "ken"]
+   ["τὸ" "ti"]
+   ["αὐτὸ" "isu met"]
+   ["πνεῦμα," "espiritu"]
+   ["διαιροῦν" "mangbingay"]
+   ["ἰδίᾳ" "bukodna"]
+   ["ἑκάστῳ" "tunggal maysa"]
+   ["καθὼς" "a kas ti kayatna"]
+   ["βούλεται." "kayatna"]],
+  12
+  [["Καθάπερ" "kasla aginggana"]
+   ["γὰρ" "ta"]
+   ["τὸ" "ti"]
+   ["σῶμα" "bagi"]
+   ["ἕν" "maysa"]
+   ["ἐστιν" "adda"]
+   ["καὶ" "ken"]
+   ["μέλη" "dagiti paset"]
+   ["πολλὰ" "adu"]
+   ["ἔχει," "addaan"]
+   ["πάντα" "amin"]
+   ["δὲ" "ngem"]
+   ["τὰ" "dagiti"]
+   ["μέλη" "paset"]
+   ["τοῦ" "ti"]
+   ["σώματος" "bagi"]
+   ["πολλὰ" "adu"]
+   ["ὄντα" "addaanda"]
+   ["ἕν" "maysa"]
+   ["ἐστιν" "adda"]
+   ["σῶμα," "bagi"]
+   ["οὕτως" "kasta"]
+   ["καὶ" "ket"]
+   ["ὁ" "ti"]
+   ["Χριστός·" "Kristo"]],
+  13
+  [["καὶ" "ken"]
+   ["γὰρ" "ta"]
+   ["ἐν" "iti"]
+   ["ἑνὶ" "maysa"]
+   ["πνεύματι" "Espiritu"]
+   ["ἡμεῖς" "dakami"]
+   ["πάντες" "amin"]
+   ["εἰς" "iti"]
+   ["ἓν" "maysa"]
+   ["σῶμα" "bagi"]
+   ["ἐβαπτίσθημεν," "naibautismoakami"]
+   ["εἴτε" "no"]
+   ["Ἰουδαῖοι" "Judio"]
+   ["εἴτε" "no"]
+   ["Ἕλληνες," "Griego"]
+   ["εἴτε" "no"]
+   ["δοῦλοι" "adipen"]
+   ["εἴτε" "no"]
+   ["ἐλεύθεροι," "nakawaya"]
+   ["καὶ" "ken"]
+   ["πάντες" "amin"]
+   ["ἓν" "maysa"]
+   ["πνεῦμα" "Espiritu"]
+   ["ἐποτίσθημεν." "nainnemkami"]],
+  14
+  [["καὶ" "ken"]
+   ["γὰρ" "ta"]
+   ["τὸ" "ti"]
+   ["σῶμα" "bagi"]
+   ["οὐκ" "saan"]
+   ["ἔστιν" "adda"]
+   ["ἓν" "maysa"]
+   ["μέλος" "paset"]
+   ["ἀλλὰ" "no di ket"]
+   ["πολλά." "adu"]],
+  15
+  [["ἐὰν" "no"]
+   ["εἴπῃ" "kunaenna"]
+   ["ὁ" "ti"]
+   ["πούς," "saka"]
+   ["ὅτι" "ta"]
+   ["οὐκ" "saan"]
+   ["εἰμὶ" "addaak"]
+   ["χείρ," "ima"]
+   ["οὐκ" "saan"]
+   ["εἰμὶ" "addaak"]
+   ["ἐκ" "iti"]
+   ["τοῦ" "ti"]
+   ["σώματος," "bagi"]
+   ["οὐ" "saan"]
+   ["παρὰ" "gapu"]
+   ["τοῦτο" "dayta"]
+   ["οὐκ" "saan"]
+   ["ἔστιν" "adda"]
+   ["ἐκ" "iti"]
+   ["τοῦ" "ti"]
+   ["σώματος·" "bagi"]],
+  16
+  [["καὶ" "ken"]
+   ["ἐὰν" "no"]
+   ["εἴπῃ" "kunaenna"]
+   ["τὸ" "ti"]
+   ["οὖς," "talingga"]
+   ["ὅτι" "ta"]
+   ["οὐκ" "saan"]
+   ["εἰμὶ" "addaak"]
+   ["ὀφθαλμός," "mata"]
+   ["οὐκ" "saan"]
+   ["εἰμὶ" "addaak"]
+   ["ἐκ" "iti"]
+   ["τοῦ" "ti"]
+   ["σώματος," "bagi"]
+   ["οὐ" "saan"]
+   ["παρὰ" "gapu"]
+   ["τοῦτο" "dayta"]
+   ["οὐκ" "saan"]
+   ["ἔστιν" "adda"]
+   ["ἐκ" "iti"]
+   ["τοῦ" "ti"]
+   ["σώματος·" "bagi"]],
+  17
+  [["εἰ" "no"]
+   ["ὅλον" "ti sibubukel"]
+   ["τὸ" "ti"]
+   ["σῶμα" "bagi"]
+   ["ὀφθαλμός," "mata"]
+   ["ποῦ" "sadino"]
+   ["ἡ" "ti"]
+   ["ἀκοή;" "panagdengngeg"]
+   ["εἰ" "no"]
+   ["ὅλον" "ti sibubukel"]
+   ["ἀκοή," "panagdengngeg"]
+   ["ποῦ" "sadino"]
+   ["ἡ" "ti"]
+   ["ὄσφρησις;" "angot"]],
+  18
+  [["νυνὶ" "ita"]
+   ["δὲ" "ngem"]
+   ["ὁ" "ti"]
+   ["θεὸς" "Dios"]
+   ["ἔθετο" "nangikabil"]
+   ["τὰ" "dagiti"]
+   ["μέλη," "paset"]
+   ["ἓν" "maysa"]
+   ["ἕκαστον" "tunggal"]
+   ["αὐτῶν," "kadakuada"]
+   ["ἐν" "iti"]
+   ["τῷ" "ti"]
+   ["σώματι" "bagi"]
+   ["καθὼς" "a kas ti kayatna"]
+   ["ἠθέλησεν." "kinayatna"]],
+  19
+  [["εἰ" "no"]
+   ["δὲ" "ngem"]
+   ["ἦν" "adda"]
+   ["τὰ" "dagiti"]
+   ["πάντα" "amin"]
+   ["ἓν" "maysa"]
+   ["μέλος," "paset"]
+   ["ποῦ" "sadino"]
+   ["τὸ" "ti"]
+   ["σῶμα;" "bagi"]],
+  20
+  [["νῦν" "ita"]
+   ["δὲ" "ngem"]
+   ["πολλὰ" "adu"]
+   ["μὲν" "imple"]
+   ["μέλη," "paset"]
+   ["ἓν" "maysa"]
+   ["δὲ" "ngem"]
+   ["σῶμα." "bagi"]],
+  21
+  [["οὐ" "saan"]
+   ["δύναται" "mabalinna"]
+   ["δὲ" "ngem"]
+   ["ὁ" "ti"]
+   ["ὀφθαλμὸς" "mata"]
+   ["εἰπεῖν" "saoenna"]
+   ["τῇ" "ti"]
+   ["χειρί," "ima"]
+   ["χρείαν" "kasapulan"]
+   ["σου" "mo"]
+   ["οὐκ" "saan"]
+   ["ἔχω," "addaak"]
+   ["ἢ" "wenno"]
+   ["πάλιν" "manen"]
+   ["ἡ" "ti"]
+   ["κεφαλὴ" "ulo"]
+   ["τοῖς" "dagiti"]
+   ["ποσίν," "saka"]
+   ["χρείαν" "kasapulan"]
+   ["ὑμῶν" "yoyo"]
+   ["οὐκ" "saan"]
+   ["ἔχω·" "addaak"]],
+  22
+  [["ἀλλὰ" "no kasta"]
+   ["πολλῷ" "kaaduan"]
+   ["μᾶλλον" "narugit"]
+   ["τὰ" "dagiti"]
+   ["δοκοῦντα" "agparang"]
+   ["μέλη" "sanga"]
+   ["τοῦ" "ti"]
+   ["σώματος" "bagi"]
+   ["ἀσθενέστερα" "nakakapsaw"]
+   ["ὑπάρχειν" "maysa"]
+   ["ἀναγκαῖά" "nasapulan"]
+   ["ἐστιν," "italna"]],
+  23
+  [["καὶ" "ken"]
+   ["ἃ" "dagiti"]
+   ["δοκοῦμεν" "pagrugek"]
+   ["ἀτιμότερα" "madaydayaw"]
+   ["εἶναι" "maysa"]
+   ["τοῦ" "ti"]
+   ["σώματος," "bagi"]
+   ["τούτοις" "kadagitoy"]
+   ["τιμὴν" "daydayaw"]
+   ["περισσοτέραν" "nangruna"]
+   ["περιτίθεμεν," "iruarmi"]
+   ["καὶ" "ken"]
+   ["τὰ" "dagiti"]
+   ["ἀσχήμονα" "awanan-porma"]
+   ["ἡμῶν" "tayo"]
+   ["εὐσχημοσύνην" "napintas a porma"]
+   ["περισσοτέραν" "nangruna"]
+   ["ἔχει," "addaanna"]],
+  24
+  [["τὰ" "dagiti"]
+   ["δὲ" "ngem"]
+   ["εὐσχήμονα" "napintas a porma"]
+   ["ἡμῶν" "tayo"]
+   ["οὐ" "saan"]
+   ["χρείαν" "kasapulan"]
+   ["ἔχει." "addaanna"]
+   ["ἀλλὰ" "no di ket"]
+   ["ὁ" "ti"]
+   ["θεὸς" "Dios"]
+   ["συνεκέρασεν" "innayonna"]
+   ["τὸ" "ti"]
+   ["σῶμα," "bagi"]
+   ["τῷ" "ti"]
+   ["ὑστερουμένῳ" "makapukaw"]
+   ["περισσοτέραν" "nangruna"]
+   ["δοὺς" "itedna"]
+   ["τιμήν," "daydayaw"]],
+  25
+  [["ἵνα" "tapno"]
+   ["μὴ" "saan"]
+   ["ᾖ" "agbalin"]
+   ["σχίσματα" "pissara"]
+   ["ἐν" "iti"]
+   ["τῷ" "ti"]
+   ["σώματι," "bagi"]
+   ["ἀλλὰ" "no di ket"]
+   ["τὸ" "ti"]
+   ["αὐτὸ" "isu"]
+   ["ὑπὲρ" "iti"]
+   ["ἀλλήλων" "maysa iti maysa"]
+   ["μεριμνῶσιν" "agpakamariero"]
+   ["τὰ" "dagiti"]
+   ["μέλη." "sanga"]],
+  26
+  [["καὶ" "ken"]
+   ["εἴτε" "no"]
+   ["πάσχει" "agbisin"]
+   ["ἓν" "maysa"]
+   ["μέλος," "sanga"]
+   ["συνπάσχει" "agbisin"]
+   ["πάντα" "amin"]
+   ["τὰ" "dagiti"]
+   ["μέλη·" "sanga"]
+   ["εἴτε" "no"]
+   ["δοξάζεται" "daydayawenna"]
+   ["μέλος," "sanga"]
+   ["συνχαίρει" "agragsak"]
+   ["πάντα" "amin"]
+   ["τὰ" "dagiti"]
+   ["μέλη." "sanga"]],
+  27
+  [["ὑμεῖς" "kayo"]
+   ["δέ" "ngem"]
+   ["ἐστε" "kayoyo"]
+   ["σῶμα" "bagi"]
+   ["Χριστοῦ" "ni Kristo"]
+   ["καὶ" "ken"]
+   ["μέλη" "sanga"]
+   ["ἐκ" "manipud iti"]
+   ["μέρους." "paset"]],
+  28
+  [["καὶ" "ken"]
+   ["οὓς" "dagiti"]
+   ["μὲν" "nangruna"]
+   ["ἔθετο" "inna ikabil"]
+   ["ὁ" "ti"]
+   ["θεὸς" "Dios"]
+   ["ἐν" "iti"]
+   ["τῇ" "ti"]
+   ["ἐκκλησίᾳ" "eklesia"]
+   ["πρῶτον" "umuna"]
+   ["ἀποστόλους," "dagiti apostol"]
+   ["δεύτερον" "maikadua"]
+   ["προφήτας," "dagiti propeta"]
+   ["τρίτον" "maikatlo"]
+   ["διδασκάλους," "dagiti mannursuro"]
+   ["ἔπειτα" "kalpasanna"]
+   ["δυνάμεις," "bileg"]
+   ["ἔπειτα" "kalpasanna"]
+   ["χαρίσματα" "dagiti donasion"]
+   ["ἰαμάτων," "agpangasap"]
+   ["ἀντιλήμψεις," "tulong"]
+   ["κυβερνήσεις," "panangituray"]
+   ["γένη" "dagiti kita"]
+   ["γλωσσῶν." "dagiti pagsasao"]],
+  29
+  [["μὴ" "saan"]
+   ["πάντες" "amin"]
+   ["ἀπόστολοι;" "apostol"]
+   ["μὴ" "saan"]
+   ["πάντες" "amin"]
+   ["προφῆται;" "propeta"]
+   ["μὴ" "saan"]
+   ["πάντες" "amin"]
+   ["διδάσκαλοι;" "mannursuro"]
+   ["μὴ" "saan"]
+   ["πάντες" "amin"]
+   ["δυνάμεις;" "agaramid kadagiti bileg"]],
+  30
+  [["μὴ" "saan"]
+   ["πάντες" "amin"]
+   ["χαρίσματα" "dagiti don"]
+   ["ἔχουσιν" "addaananda"]
+   ["ἰαμάτων;" "dagiti panagagas"]
+   ["μὴ" "saan"]
+   ["πάντες" "amin"]
+   ["γλώσσαις" "dila"]
+   ["λαλοῦσιν;" "agsaoda"]
+   ["μὴ" "saan"]
+   ["πάντες" "amin"]
+   ["διερμηνεύουσιν;" "ipatarusda"]],
+  31
+  [["ζηλοῦτε" "kaykayatenyo"]
+   ["δὲ" "ngem"]
+   ["τὰ" "ti"]
+   ["χαρίσματα" "dagiti don"]
+   ["τὰ" "ti"]
+   ["μείζονα." "dakdakkel"]
+   ["καὶ" "ken"]
+   ["ἔτι" "pay"]
+   ["καθ'" "masurSUR"]
+   ["ὑπερβολὴν" "nakaro unay"]
+   ["ὁδὸν" "dalan"]
+   ["ὑμῖν" "kadakayo"]
+   ["δείκνυμι." "ipakpakitaak"]]}}

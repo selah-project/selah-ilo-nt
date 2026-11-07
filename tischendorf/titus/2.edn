@@ -1,0 +1,235 @@
+{:lang :ilo,
+ :book :titus,
+ :chapter 2,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "71f466ebf4894531544dc2cda402a03734c707da89e7031764ca227aa24c1c65"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Σὺ" "sika"]
+   ["δὲ" "ngem"]
+   ["λάλει" "agsaoka"]
+   ["ἃ" "dagiti"]
+   ["πρέπει" "umiso"]
+   ["τῇ" "ti"]
+   ["ὑγιαινούσῃ" "nasayaat ken pudno"]
+   ["διδασκαλίᾳ." "panursuro"]],
+  2
+  [["πρεσβύτας" "dagiti lakay a lallaki"]
+   ["νηφαλίους" "nasinpian"]
+   ["εἶναι," "agbalin"]
+   ["σεμνούς," "dignificado"]
+   ["σώφρονας," "makapagtengtengngel iti bagina"]
+   ["ὑγιαίνοντας" "nasayaat ken pudno"]
+   ["τῇ" "ti"]
+   ["πίστει," "pammati"]
+   ["τῇ" "ti"]
+   ["ἀγάπῃ," "ayat"]
+   ["τῇ" "ti"]
+   ["ὑπομονῇ." "nataged a panagbiag"]],
+  3
+  [["πρεσβύτιδας" "dagiti lakay a babbai"]
+   ["ὡσαύτως" "iti met laeng kastoy a wagas"]
+   ["ἐν" "iti"]
+   ["καταστήματι" "kitakit"]
+   ["ἱεροπρεπεῖς," "nasantuan ti panag dangadang"]
+   ["μὴ" "saan"]
+   ["διαβόλους" "diabolos"]
+   ["μὴ" "saan"]
+   ["οἴνῳ" "ino"]
+   ["πολλῷ" "adu"]
+   ["δεδουλωμένας," "nakaisnarbo"]
+   ["καλοδιδασκάλους," "nasayaat a mangisuro"]],
+  4
+  [["ἵνα" "tapno"]
+   ["σωφρονίζωσιν" "isuroda"]
+   ["τὰς" "dagiti"]
+   ["νέας" "nakoring a babbai"]
+   ["φιλάνδρους" "ay-ayatennaa ti asawana"]
+   ["εἶναι," "agbalin"]
+   ["φιλοτέκνους," "ay-ayatenna dagiti annakna"]],
+  5
+  [["σώφρονας," "makapagtengtengngel iti bagina"]
+   ["ἁγνάς," "nalinas"]
+   ["οἰκουργούς" "agnaed iti balay"]
+   ["ἀγαθάς," "nasi-it"]
+   ["ὑποτασσομένας" "sumungbat"]
+   ["τοῖς" "dagiti"]
+   ["ἰδίοις" "kukuada"]
+   ["ἀνδράσιν," "lallaki"]
+   ["ἵνα" "tapno"]
+   ["μὴ" "saan"]
+   ["ὁ" "ti"]
+   ["λόγος" "sao"]
+   ["τοῦ" "ti"]
+   ["θεοῦ" "Dios"]
+   ["βλασφημῆται." "maibusor"]],
+  6
+  [["Τοὺς" "Dagiti"]
+   ["νεωτέρους" "ubbing a lallaki"]
+   ["ὡσαύτως" "iti met laeng kastoy a wagas"]
+   ["παρακάλει" "paraoka"]
+   ["σωφρονεῖν" "makapagtengtengngel iti bagida"]],
+  7
+  [["περὶ" "maipapan"]
+   ["πάντα," "amin"]
+   ["σεαυτὸν" "bagim"]
+   ["παρεχόμενος" "iparangmo"]
+   ["τύπον" "pagiddanan"]
+   ["καλῶν" "naimbag"]
+   ["ἔργων," "dagiti aramid"]
+   ["ἐν" "iti"]
+   ["τῇ" "ti"]
+   ["διδασκαλίᾳ" "panursuro"]
+   ["ἀφθορίαν," "kinapudno a saan maibusbor"]
+   ["σεμνότητα," "dignidad"]],
+  8
+  [["λόγον" "sao"]
+   ["ὑγιῆ" "nasayaat ken pudno"]
+   ["ἀκατάγνωστον," "awan makabasolna"]
+   ["ἵνα" "tapno"]
+   ["ὁ" "ti"]
+   ["ἐξ" "manipud"]
+   ["ἐναντίας" "kasumbangir"]
+   ["ἐντραπῇ" "makaisemta"]
+   ["μηδὲν" "awan"]
+   ["ἔχων" "addaan"]
+   ["λέγειν" "agbasa"]
+   ["περὶ" "maipapan"]
+   ["ἡμῶν" "kadakami"]
+   ["φαῦλον." "dakes"]],
+  9
+  [["Δούλους" "Dagiti adipen"]
+   ["ἰδίοις" "kukuada"]
+   ["δεσπόταις" "tagabacoad"]
+   ["ὑποτάσσεσθαι" "sumungbat"]
+   ["ἐν" "iti"]
+   ["πᾶσιν," "amin"]
+   ["εὐαρέστους" "kailianan"]
+   ["εἶναι," "agbalin"]
+   ["μὴ" "saan"]
+   ["ἀντιλέγοντας," "sumumsungaili"]],
+  10
+  [["μὴ" "saan"]
+   ["νοσφιζομένους," "mangala iti saoan para iti bagina"]
+   ["ἀλλὰ" "no di ket"]
+   ["πᾶσαν" "amin"]
+   ["πίστιν" "pammati"]
+   ["ἐνδεικνυμένους" "iparangda"]
+   ["ἀγαθήν," "naimbag"]
+   ["ἵνα" "tapno"]
+   ["τὴν" "ti"]
+   ["διδασκαλίαν" "panursuro"]
+   ["τὴν" "ti"]
+   ["τοῦ" "ti"]
+   ["σωτῆρος" "Mannalakan"]
+   ["ἡμῶν" "kadakami"]
+   ["θεοῦ" "Dios"]
+   ["κοσμῶσιν" "pagidayawananda"]
+   ["ἐν" "iti"]
+   ["πᾶσιν." "amin"]],
+  11
+  [["Ἐπεφάνη" "Naparang"]
+   ["γὰρ" "ta"]
+   ["ἡ" "ti"]
+   ["χάρις" "grasia"]
+   ["τοῦ" "ti"]
+   ["θεοῦ" "Dios"]
+   ["σωτήριος" "mannalakan"]
+   ["πᾶσιν" "amin"]
+   ["ἀνθρώποις," "tattao"]],
+  12
+  [["παιδεύουσα" "nangisuro"]
+   ["ἡμᾶς" "kadakami"]
+   ["ἵνα" "tapno"]
+   ["ἀρνησάμενοι" "ibbawatayo"]
+   ["τὴν" "ti"]
+   ["ἀσέβειαν" "di-pagdayaw iti Dios"]
+   ["καὶ" "ken"]
+   ["τὰς" "dagiti"]
+   ["κοσμικὰς" "ti lubong"]
+   ["ἐπιθυμίας" "kadawyan a kaykayat"]
+   ["σωφρόνως" "addaan nasinpian a panunot"]
+   ["καὶ" "ken"]
+   ["δικαίως" "makanlinteg"]
+   ["καὶ" "ken"]
+   ["εὐσεβῶς" "addaan pammati iti Dios"]
+   ["ζήσωμεν" "agbiagtayo"]
+   ["ἐν" "iti"]
+   ["τῷ" "ti"]
+   ["νῦν" "ita"]
+   ["αἰῶνι," "panawen"]],
+  13
+  [["προσδεχόμενοι" "aguray"]
+   ["τὴν" "ti"]
+   ["μακαρίαν" "naindagelan"]
+   ["ἐλπίδα" "palpaliiw"]
+   ["καὶ" "ken"]
+   ["ἐπιφάνειαν" "panangparang"]
+   ["τῆς" "ti"]
+   ["δόξης" "daydayaw"]
+   ["τοῦ" "ti"]
+   ["μεγάλου" "dakkel"]
+   ["θεοῦ" "Dios"]
+   ["καὶ" "ken"]
+   ["σωτῆρος" "Mannalakan"]
+   ["ἡμῶν" "tayo"]
+   ["Χριστοῦ" "kenni Cristo"]
+   ["Ἰησοῦ," "kenni Jesus"]],
+  14
+  [["ὃς" "ti"]
+   ["ἔδωκεν" "itedna"]
+   ["ἑαυτὸν" "bagina"]
+   ["ὑπὲρ" "para"]
+   ["ἡμῶν" "tayo"]
+   ["ἵνα" "tapno"]
+   ["λυτρώσηται" "agtubbot"]
+   ["ἡμᾶς" "tayo"]
+   ["ἀπὸ" "manipud"]
+   ["πάσης" "amin"]
+   ["ἀνομίας" "basol"]
+   ["καὶ" "ken"]
+   ["καθαρίσῃ" "dalusenna"]
+   ["ἑαυτῷ" "kenkuana"]
+   ["λαὸν" "umili"]
+   ["περιούσιον," "bukbukod"]
+   ["ζηλωτὴν" "agay-ayat"]
+   ["καλῶν" "nasayaat"]
+   ["ἔργων." "aramid"]],
+  15
+  [["Ταῦτα" "dagitoy"]
+   ["λάλει" "ibagam"]
+   ["καὶ" "ken"]
+   ["παρακάλει" "lawagam"]
+   ["καὶ" "ken"]
+   ["ἔλεγχε" "idalusam"]
+   ["μετὰ" "addaan"]
+   ["πάσης" "amin"]
+   ["ἐπιταγῆς·" "bilin"]
+   ["μηδείς" "awan"]
+   ["σου" "mo"]
+   ["περιφρονείτω." "pagbasaanna"]]}}

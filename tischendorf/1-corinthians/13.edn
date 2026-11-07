@@ -1,0 +1,239 @@
+{:lang :ilo,
+ :book :1-corinthians,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἐὰν" "No"]
+   ["ταῖς" "dagiti"]
+   ["γλώσσαις" "dila"]
+   ["τῶν" "dagiti"]
+   ["ἀνθρώπων" "tattao"]
+   ["λαλῶ" "agsaok"]
+   ["καὶ" "ken"]
+   ["τῶν" "dagiti"]
+   ["ἀγγέλων," "anghel"]
+   ["ἀγάπην" "ayat"]
+   ["δὲ" "ngem"]
+   ["μὴ" "saan"]
+   ["ἔχω," "addaanak"]
+   ["γέγονα" "agbalinak"]
+   ["χαλκὸς" "gambang"]
+   ["ἠχῶν" "umuni"]
+   ["ἢ" "wenno"]
+   ["κύμβαλον" "simbalo"]
+   ["ἀλαλάζον." "agkalingging"]],
+  2
+  [["καὶ" "Ken"]
+   ["ἐὰν" "No"]
+   ["ἔχω" "addaanak"]
+   ["προφητείαν" "propesia"]
+   ["καὶ" "ken"]
+   ["εἰδῶ" "ammoak"]
+   ["τὰ" "dagiti"]
+   ["μυστήρια" "misterio"]
+   ["πάντα" "amin"]
+   ["καὶ" "ken"]
+   ["πᾶσαν" "amin"]
+   ["τὴν" "ti"]
+   ["γνῶσιν," "pannakaammo"]
+   ["καὶ" "ken"]
+   ["ἐὰν" "No"]
+   ["ἔχω" "addaanak"]
+   ["πᾶσαν" "amin"]
+   ["τὴν" "ti"]
+   ["πίστιν" "pammati"]
+   ["ὥστε" "nga"]
+   ["ὄρη" "dagiti bantay"]
+   ["μεθιστάναι," "iyakar"]
+   ["ἀγάπην" "ayat"]
+   ["δὲ" "ngem"]
+   ["μὴ" "saan"]
+   ["ἔχω," "addaanak"]
+   ["οὐθέν" "awan"]
+   ["εἰμι." "siak"]],
+  3
+  [["καὶ" "Ken"]
+   ["ἐὰν" "No"]
+   ["ψωμίσω" "ipangan"]
+   ["πάντα" "amin"]
+   ["τὰ" "dagiti"]
+   ["ὑπάρχοντά" "tagikua"]
+   ["μου," "ko"]
+   ["καὶ" "ken"]
+   ["ἐὰν" "No"]
+   ["παραδῶ" "ited"]
+   ["τὸ" "ti"]
+   ["σῶμά" "bagi"]
+   ["μου" "ko"]
+   ["ἵνα" "tapno"]
+   ["καυθήσομαι," "mapuoran"]
+   ["ἀγάπην" "ayat"]
+   ["δὲ" "ngem"]
+   ["μὴ" "saan"]
+   ["ἔχω," "addaanak"]
+   ["οὐθὲν" "awan"]
+   ["ὠφελοῦμαι." "maikan"]],
+  4
+  [["ἡ" "Ti"]
+   ["ἀγάπη" "ayat"]
+   ["μακροθυμεῖ," "agpasiensia"]
+   ["χρηστεύεται" "naimbang ti aramidna"]
+   ["ἡ" "Ti"]
+   ["ἀγάπη," "ayat"]
+   ["οὐ" "saan"]
+   ["ζηλοῖ," "maaw"]
+   ["ἡ" "Ti"]
+   ["ἀγάπη" "ayat"]
+   ["οὐ" "saan"]
+   ["περπερεύεται," "agdaydayaw ti bagina"]
+   ["οὐ" "saan"]
+   ["φυσιοῦται," "agtagibabaw"]],
+  5
+  [["οὐκ" "saan"]
+   ["ἀσχημονεῖ," "agaramid ti di-naimbang"]
+   ["οὐ" "saan"]
+   ["ζητεῖ" "agbiruk"]
+   ["τὰ" "dagiti"]
+   ["ἑαυτῆς," "bagina"]
+   ["οὐ" "saan"]
+   ["παροξύνεται," "agriing"]
+   ["οὐ" "saan"]
+   ["λογίζεται" "ibilang"]
+   ["τὸ" "ti"]
+   ["κακόν," "dakes"]],
+  6
+  [["οὐ" "saan"]
+   ["χαίρει" "agragsak"]
+   ["ἐπὶ" "iti"]
+   ["τῇ" "ti"]
+   ["ἀδικίᾳ," "di-kinalinteg"]
+   ["συνχαίρει" "agragsak a kadua"]
+   ["δὲ" "ngem"]
+   ["τῇ" "ti"]
+   ["ἀληθείᾳ·" "katuduan"]],
+  7
+  [["πάντα" "Amin"]
+   ["στέγει," "maawat"]
+   ["πάντα" "Amin"]
+   ["πιστεύει," "mamati"]
+   ["πάντα" "Amin"]
+   ["ἐλπίζει," "agnamnama"]
+   ["πάντα" "Amin"]
+   ["ὑπομένει." "aginina"]],
+  8
+  [["Ἡ" "Ti"]
+   ["ἀγάπη" "ayat"]
+   ["οὐδέποτε" "saan kailan"]
+   ["πίπτει·" "matnag"]
+   ["εἴτε" "wenno"]
+   ["δὲ" "ngem"]
+   ["προφητεῖαι," "dagiti propesia"]
+   ["καταργηθήσονται·" "maikkat"]
+   ["εἴτε" "wenno"]
+   ["γλῶσσαι," "dagiti dila"]
+   ["παύσονται·" "agsardeng"]
+   ["εἴτε" "wenno"]
+   ["γνῶσις," "pannakaammo"]
+   ["καταργηθήσεται." "maikkat"]],
+  9
+  [["ἐκ" "Manipud"]
+   ["μέρους" "paset"]
+   ["γὰρ" "ta"]
+   ["γινώσκομεν" "ammotayo"]
+   ["καὶ" "ken"]
+   ["ἐκ" "manipud"]
+   ["μέρους" "paset"]
+   ["προφητεύομεν·" "agpropetatayo"]],
+  10
+  [["ὅταν" "No"]
+   ["δὲ" "ngem"]
+   ["ἔλθῃ" "umay"]
+   ["τὸ" "ti"]
+   ["τέλειον," "naan-anay"]
+   ["τὸ" "ti"]
+   ["ἐκ" "manipud"]
+   ["μέρους" "paset"]
+   ["καταργηθήσεται." "maikkat"]],
+  11
+  [["ὅτε" "idi"]
+   ["ἤμην" "addaak"]
+   ["νήπιος," "ubbing"]
+   ["ἐλάλουν" "agsasaok"]
+   ["ὡς" "a kas"]
+   ["νήπιος," "ubbing"]
+   ["ἐφρόνουν" "panunotak"]
+   ["ὡς" "a kas"]
+   ["νήπιος," "ubbing"]
+   ["ἐλογιζόμην" "ibilangak"]
+   ["ὡς" "a kas"]
+   ["νήπιος·" "ubbing"]
+   ["ὅτε" "idi"]
+   ["γέγονα" "nagbalinak"]
+   ["ἀνήρ," "lalaki"]
+   ["κατήργηκα" "naikkatko"]
+   ["τὰ" "ti"]
+   ["τοῦ" "ti"]
+   ["νηπίου." "ubbing"]],
+  12
+  [["βλέπομεν" "kitaentayo"]
+   ["γὰρ" "ta"]
+   ["ἄρτι" "ita"]
+   ["δι'" "babaen"]
+   ["ἐσόπτρου" "espeho"]
+   ["ἐν" "iti"]
+   ["αἰνίγματι," "pallutong"]
+   ["τότε" "idiay"]
+   ["δὲ" "ngem"]
+   ["πρόσωπον" "rupa"]
+   ["πρὸς" "iti"]
+   ["πρόσωπον·" "rupa"]
+   ["ἄρτι" "ita"]
+   ["γινώσκω" "ammok"]
+   ["ἐκ" "manipud"]
+   ["μέρους," "paset"]
+   ["τότε" "idiay"]
+   ["δὲ" "ngem"]
+   ["ἐπιγνώσομαι" "maammuantok"]
+   ["καθὼς" "a kas"]
+   ["καὶ" "ken"]
+   ["ἐπεγνώσθην." "naammuantak"]],
+  13
+  [["νυνὶ" "ita"]
+   ["δὲ" "ngem"]
+   ["μένει" "agtultuloy"]
+   ["πίστις," "papatti"]
+   ["ἐλπίς," "pagur-urayan"]
+   ["ἀγάπη," "ayat"]
+   ["τὰ" "ti"]
+   ["τρία" "tallo"]
+   ["ταῦτα·" "dagitoy"]
+   ["μείζων" "dakdakkel"]
+   ["δὲ" "ngem"]
+   ["τούτων" "kadagitoy"]
+   ["ἡ" "ti"]
+   ["ἀγάπη." "ayat"]]}}

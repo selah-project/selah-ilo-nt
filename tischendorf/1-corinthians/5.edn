@@ -1,0 +1,263 @@
+{:lang :ilo,
+ :book :1-corinthians,
+ :chapter 5,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ὅλως" "amin"]
+   ["ἀκούεται" "maammuan"]
+   ["ἐν" "iti"]
+   ["ὑμῖν" "kanyayo"]
+   ["πορνεία," "imoralidad"]
+   ["καὶ" "ken"]
+   ["τοιαύτη" "kastoy"]
+   ["πορνεία" "imoralidad"]
+   ["ἥτις" "a daytoy"]
+   ["οὐδὲ" "saan pay la"]
+   ["ἐν" "iti"]
+   ["τοῖς" "ti"]
+   ["ἔθνεσιν," "pagilian"]
+   ["ὥστε" "isu nga"]
+   ["γυναῖκά" "asawa"]
+   ["τινα" "maysa"]
+   ["τοῦ" "ti"]
+   ["πατρὸς" "amana"]
+   ["ἔχειν." "nga addaan"]],
+  2
+  [["καὶ" "ken"]
+   ["ὑμεῖς" "dakayo"]
+   ["πεφυσιωμένοι" "agpangarok"]
+   ["ἐστέ," "kamo"]
+   ["καὶ" "ken"]
+   ["οὐχὶ" "saan"]
+   ["μᾶλλον" "ad-adu ngarud"]
+   ["ἐπενθήσατε," "nagdandanag"]
+   ["ἵνα" "tapno"]
+   ["ἀρθῇ" "maikkat"]
+   ["ἐκ" "manipud iti"]
+   ["μέσου" "tengnga"]
+   ["ὑμῶν" "kanyayo"]
+   ["ὁ" "ti"]
+   ["τὸ" "ti"]
+   ["ἔργον" "aramid"]
+   ["τοῦτο" "daytoy"]
+   ["πράξας;" "aramidenna"]],
+  3
+  [["ἐγὼ" "siak"]
+   ["μὲν" "laeng"]
+   ["γάρ," "ta"]
+   ["ἀπὼν" "awanak"]
+   ["τῷ" "ti"]
+   ["σώματι" "bagi"]
+   ["παρὼν" "addaak"]
+   ["δὲ" "ngem"]
+   ["τῷ" "ti"]
+   ["πνεύματι," "espiritu"]
+   ["ἤδη" "ita pay"]
+   ["κέκρικα" "nakomkon"]
+   ["ὡς" "kas"]
+   ["παρὼν" "adda"]
+   ["τὸν" "ti"]
+   ["οὕτως" "kastoy"]
+   ["τοῦτο" "daytoy"]
+   ["κατεργασάμενον" "naaramidanna"]],
+  4
+  [["ἐν" "iti"]
+   ["τῷ" "ti"]
+   ["ὀνόματι" "nagan"]
+   ["τοῦ" "ti"]
+   ["κυρίου" "Apo"]
+   ["Ἰησοῦ," "Jesus"]
+   ["συναχθέντων" "naurnong"]
+   ["ὑμῶν" "kanyayo"]
+   ["καὶ" "ken"]
+   ["τοῦ" "ti"]
+   ["ἐμοῦ" "kaniak"]
+   ["πνεύματος" "espiritu"]
+   ["σὺν" "kadua"]
+   ["τῇ" "ti"]
+   ["δυνάμει" "bileg"]
+   ["τοῦ" "ti"]
+   ["κυρίου" "Apo"]
+   ["ἡμῶν" "tayo"]
+   ["Ἰησοῦ," "Jesus"]],
+  5
+  [["παραδοῦναι" "ipaay"]
+   ["τὸν" "ti"]
+   ["τοιοῦτον" "kastoy"]
+   ["τῷ" "ti"]
+   ["σατανᾷ" "Satanas"]
+   ["εἰς" "iti"]
+   ["ὄλεθρον" "panagdadael"]
+   ["τῆς" "ti"]
+   ["σαρκός," "lasag"]
+   ["ἵνα" "tapno"]
+   ["τὸ" "ti"]
+   ["πνεῦμα" "espiritu"]
+   ["σωθῇ" "masalakan"]
+   ["ἐν" "iti"]
+   ["τῇ" "ti"]
+   ["ἡμέρᾳ" "aldaw"]
+   ["τοῦ" "ti"]
+   ["κυρίου" "Apo"]
+   ["Ἰησοῦ." "Jesus"]],
+  6
+  [["Οὐ" "saan"]
+   ["καλὸν" "naimbag"]
+   ["τὸ" "ti"]
+   ["καύχημα" "panagdaydayaw"]
+   ["ὑμῶν." "kanyayo"]
+   ["οὐκ" "saan"]
+   ["οἴδατε" "ammoyo"]
+   ["ὅτι" "a"]
+   ["μικρὰ" "bassit"]
+   ["ζύμη" "innao"]
+   ["ὅλον" "amin"]
+   ["τὸ" "ti"]
+   ["φύραμα" "masa"]
+   ["ζυμοῖ;" "agburoburo"]],
+  7
+  [["ἐκκαθάρατε" "dalusanyo"]
+   ["τὴν" "ti"]
+   ["παλαιὰν" "daan"]
+   ["ζύμην," "innao"]
+   ["ἵνα" "tapno"]
+   ["ἦτε" "kamo"]
+   ["νέον" "baro"]
+   ["φύραμα," "masa"]
+   ["καθώς" "a kas"]
+   ["ἐστε" "kamo"]
+   ["ἄζυμοι·" "awan innaona"]
+   ["καὶ" "ken"]
+   ["γὰρ" "ta"]
+   ["τὸ" "ti"]
+   ["πάσχα" "Paskua"]
+   ["ἡμῶν" "tayo"]
+   ["ἐτύθη" "naisakripisio"]
+   ["Χριστός·" "Kristo"]],
+  8
+  [["ὥστε" "isu nga"]
+   ["ἑορτάζωμεν," "agfiestatayo"]
+   ["μὴ" "saan"]
+   ["ἐν" "iti"]
+   ["ζύμῃ" "innao"]
+   ["παλαιᾷ" "daan"]
+   ["μηδὲ" "ken saan"]
+   ["ἐν" "iti"]
+   ["ζύμῃ" "innao"]
+   ["κακίας" "kinadakes"]
+   ["καὶ" "ken"]
+   ["πονηρίας," "panagdakes"]
+   ["ἀλλ'" "no di ket"]
+   ["ἐν" "iti"]
+   ["ἀζύμοις" "dagiti awan innaona"]
+   ["εἰλικρινίας" "kinalinas"]
+   ["καὶ" "ken"]
+   ["ἀληθείας." "katuodan"]],
+  9
+  [["Ἔγραψα" "inksiribko"]
+   ["ὑμῖν" "kadayoam"]
+   ["ἐν" "iti"]
+   ["τῇ" "ti"]
+   ["ἐπιστολῇ" "surat"]
+   ["μὴ" "saan"]
+   ["συναναμίγνυσθαι" "makikadua"]
+   ["πόρνοις," "kadagiti bakla a nakabasol"]],
+  10
+  [["οὐ" "saan"]
+   ["πάντως" "amin a kasapulan"]
+   ["τοῖς" "dagiti"]
+   ["πόρνοις" "bakla a nakabasol"]
+   ["τοῦ" "ti"]
+   ["κόσμου" "lubong"]
+   ["τούτου" "daytoy"]
+   ["ἢ" "wenno"]
+   ["τοῖς" "dagiti"]
+   ["πλεονέκταις" "aramid a nakaimut iti sakup"]
+   ["καὶ" "ken"]
+   ["ἅρπαξιν" "aglaok"]
+   ["ἢ" "wenno"]
+   ["εἰδωλολάτραις," "diostiwtra"]
+   ["ἐπεὶ" "ta"]
+   ["ὠφείλετε" "nagaidasokayo"]
+   ["ἄρα" "isunga"]
+   ["ἐκ" "iti"]
+   ["τοῦ" "ti"]
+   ["κόσμου" "lubong"]
+   ["ἐξελθεῖν." "rumuar"]],
+  11
+  [["νυνὶ" "ita"]
+   ["δὲ" "ngem"]
+   ["ἔγραψα" "inksiribko"]
+   ["ὑμῖν" "kadayoam"]
+   ["μὴ" "saan"]
+   ["συναναμίγνυσθαι" "makikadua"]
+   ["ἐάν" "no"]
+   ["τις" "adda maysa"]
+   ["ἀδελφὸς" "kabsat"]
+   ["ὀνομαζόμενος" "naawagan"]
+   ["ᾖ" "agtakder"]
+   ["πόρνος" "a bakla a nakabasol"]
+   ["ἢ" "wenno"]
+   ["πλεονέκτης" "nakaimut iti sakup"]
+   ["ἢ" "wenno"]
+   ["εἰδωλολάτρης" "diostiwtra"]
+   ["ἢ" "wenno"]
+   ["λοίδορος" "manginsulta"]
+   ["ἢ" "wenno"]
+   ["μέθυσος" "bnnang"]
+   ["ἢ" "wenno"]
+   ["ἅρπαξ," "aglaok"]
+   ["τῷ" "ti"]
+   ["τοιούτῳ" "kasta a tao"]
+   ["μηδὲ" "saan met"]
+   ["συνεσθίειν." "mangan kaduana"]],
+  12
+  [["τί" "ania"]
+   ["γάρ" "ta"]
+   ["μοι" "kaniak"]
+   ["τοὺς" "dagiti"]
+   ["ἔξω" "ruar"]
+   ["κρίνειν;" "ukomen"]
+   ["οὐχὶ" "saan kadi"]
+   ["τοὺς" "dagiti"]
+   ["ἔσω" "uneg"]
+   ["ὑμεῖς" "kayo"]
+   ["κρίνετε;" "ukomendakayo"]],
+  13
+  [["τοὺς" "dagiti"]
+   ["δὲ" "ngem"]
+   ["ἔξω" "ruar"]
+   ["ὁ" "ti"]
+   ["θεὸς" "Dios"]
+   ["κρινεῖ." "ukomanna"]
+   ["ἐξάρατε" "ikkatyo"]
+   ["τὸν" "ti"]
+   ["πονηρὸν" "dakes"]
+   ["ἐξ" "iti"]
+   ["ὑμῶν" "kadakayo"]
+   ["αὐτῶν." "kadakuada"]]}}

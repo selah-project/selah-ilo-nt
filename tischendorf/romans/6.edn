@@ -1,0 +1,429 @@
+{:lang :ilo,
+ :book :romans,
+ :chapter 6,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "1943759840a3e46c31c41a3bb84cc11618092ec5d4f644250fb514acddb8380a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τί" "ania"]
+   ["οὖν" "ngarud"]
+   ["ἐροῦμεν;" "saoentayo"]
+   ["ἐπιμένωμεν" "agtultuloykami"]
+   ["τῇ" "ti"]
+   ["ἁμαρτίᾳ," "basol"]
+   ["ἵνα" "tapno"]
+   ["ἡ" "ti"]
+   ["χάρις" "grasia"]
+   ["πλεονάσῃ;" "ad-aduen"]],
+  2
+  [["μὴ" "saan"]
+   ["γένοιτο·" "agbalin koma"]
+   ["οἵτινες" "dagitoy a"]
+   ["ἀπεθάνομεν" "immataykami"]
+   ["τῇ" "ti"]
+   ["ἁμαρτίᾳ," "basol"]
+   ["πῶς" "kasano"]
+   ["ἔτι" "pay"]
+   ["ζήσομεν" "agbiagkayo"]
+   ["ἐν" "iti"]
+   ["αὐτῇ;" "dayta"]],
+  3
+  [["ἢ" "wenno"]
+   ["ἀγνοεῖτε" "diakayo ammo"]
+   ["ὅτι" "a"]
+   ["ὅσοι" "amin a"]
+   ["ἐβαπτίσθημεν" "naibaptisarkami"]
+   ["εἰς" "iti"]
+   ["Χριστὸν" "Kristo"]
+   ["Ἰησοῦν" "Jesus"]
+   ["εἰς" "iti"]
+   ["τὸν" "ti"]
+   ["θάνατον" "ipapatay"]
+   ["αὐτοῦ" "na"]
+   ["ἐβαπτίσθημεν;" "naibaptisarkami"]],
+  4
+  [["συνετάφημεν" "naipunarkami a kaduana"]
+   ["οὖν" "ngarud"]
+   ["αὐτῷ" "kenkuana"]
+   ["διὰ" "babaen iti"]
+   ["τοῦ" "ti"]
+   ["βαπτίσματος" "bautismo"]
+   ["εἰς" "iti"]
+   ["τὸν" "ti"]
+   ["θάνατον," "ipapatay"]
+   ["ἵνα" "tapno"]
+   ["ὥσπερ" "a kas"]
+   ["ἠγέρθη" "sinangpet a naisubli"]
+   ["Χριστὸς" "ni Kristo"]
+   ["ἐκ" "manipud kadagiti"]
+   ["νεκρῶν" "natay"]
+   ["διὰ" "babaen iti"]
+   ["τῆς" "ti"]
+   ["δόξης" "daydayaw"]
+   ["τοῦ" "ti"]
+   ["πατρός," "ama"]
+   ["οὕτως" "kasta met"]
+   ["καὶ" "ken"]
+   ["ἡμεῖς" "dakayo"]
+   ["ἐν" "iti"]
+   ["καινότητι" "baro a biag"]
+   ["ζωῆς" "biag"]
+   ["περιπατήσωμεν." "agnagnatakayo"]],
+  5
+  [["εἰ" "no"]
+   ["γὰρ" "ta"]
+   ["σύμφυτοι" "nainnaikami"]
+   ["γεγόναμεν" "nagbalinkami"]
+   ["τῷ" "ti"]
+   ["ὁμοιώματι" "pannakaipadpada"]
+   ["τοῦ" "ti"]
+   ["θανάτου" "ipapatay"]
+   ["αὐτοῦ," "na"]
+   ["ἀλλὰ" "no din"]
+   ["καὶ" "ken"]
+   ["τῆς" "ti"]
+   ["ἀναστάσεως" "panagungar"]
+   ["ἐσόμεθα·" "agturaykami"]],
+  6
+  [["τοῦτο" "daytoy"]
+   ["γινώσκοντες," "ammatayo"]
+   ["ὅτι" "a"]
+   ["ὁ" "ti"]
+   ["παλαιὸς" "daan"]
+   ["ἡμῶν" "tayo"]
+   ["ἄνθρωπος" "tao"]
+   ["συνεσταυρώθη," "nakipatay iti krus"]
+   ["ἵνα" "tapno"]
+   ["καταργηθῇ" "maaw-awid"]
+   ["τὸ" "ti"]
+   ["σῶμα" "bagi"]
+   ["τῆς" "ti"]
+   ["ἁμαρτίας," "basol"]
+   ["τοῦ" "ti"]
+   ["μηκέτι" "saan a maddumatpay"]
+   ["δουλεύειν" "agadipen"]
+   ["ἡμᾶς" "tayo"]
+   ["τῇ" "ti"]
+   ["ἁμαρτίᾳ·" "basol"]],
+  7
+  [["ὁ" "ti"]
+   ["γὰρ" "ta"]
+   ["ἀποθανὼν" "immatay"]
+   ["δεδικαίωται" "nailintegan"]
+   ["ἀπὸ" "manipud iti"]
+   ["τῆς" "ti"]
+   ["ἁμαρτίας." "basol"]],
+  8
+  [["εἰ" "no"]
+   ["δὲ" "no din"]
+   ["ἀπεθάνομεν" "immataykami"]
+   ["σὺν" "kadua ni"]
+   ["Χριστῷ," "Kristo"]
+   ["πιστεύομεν" "patpatientayo"]
+   ["ὅτι" "a"]
+   ["καὶ" "ken"]
+   ["συζήσομεν" "agbiagkayo a kaduana"]
+   ["αὐτῷ·" "kenkuana"]],
+  9
+  [["εἰδότες" "ammoyo"]
+   ["ὅτι" "a"]
+   ["Χριστὸς" "ni Kristo"]
+   ["ἐγερθεὶς" "immatay ken immarisek"]
+   ["ἐκ" "manipud kadagiti"]
+   ["νεκρῶν" "natay"]
+   ["οὐκέτι" "saan a maddumatpay"]
+   ["ἀποθνῄσκει," "matay"]
+   ["θάνατος" "ti ipapatay"]
+   ["αὐτοῦ" "na"]
+   ["οὐκέτι" "saan a maddumatpay"]
+   ["κυριεύει." "agturay"]],
+  10
+  [["ὃ" "ta"]
+   ["γὰρ" "ta"]
+   ["ἀπέθανεν," "immatay"]
+   ["τῇ" "ti"]
+   ["ἁμαρτίᾳ" "basol"]
+   ["ἀπέθανεν" "immatay"]
+   ["ἐφάπαξ·" "maminsan laeng"]
+   ["ὃ" "ti"]
+   ["δὲ" "no din"]
+   ["ζῇ," "agbiag"]
+   ["ζῇ" "agbiag"]
+   ["τῷ" "ti"]
+   ["θεῷ." "Dios"]],
+  11
+  [["οὕτως" "kasta"]
+   ["καὶ" "ken"]
+   ["ὑμεῖς" "dakayo"]
+   ["λογίζεσθε" "bilangenyoyo"]
+   ["ἑαυτοὺς" "dagiti bagikayo"]
+   ["εἶναι" "agbalin"]
+   ["νεκροὺς" "natay"]
+   ["μὲν" "maysa a gatad"]
+   ["τῇ" "ti"]
+   ["ἁμαρτίᾳ" "basol"]
+   ["ζῶντας" "agbiag"]
+   ["δὲ" "ngem"]
+   ["τῷ" "ti"]
+   ["θεῷ" "Dios"]
+   ["ἐν" "iti"]
+   ["Χριστῷ" "Kristo"]
+   ["Ἰησοῦ." "Jesus"]],
+  12
+  [["μὴ" "saan"]
+   ["οὖν" "kasta ngarud"]
+   ["βασιλευέτω" "agturay koma"]
+   ["ἡ" "ti"]
+   ["ἁμαρτία" "basol"]
+   ["ἐν" "iti"]
+   ["τῷ" "ti"]
+   ["θνητῷ" "mabalin a matay"]
+   ["ὑμῶν" "yo"]
+   ["σώματι" "bagi"]
+   ["εἰς" "iti"]
+   ["τὸ" "ti"]
+   ["ὑπακούειν" "panagtalek"]
+   ["ταῖς" "dagiti"]
+   ["ἐπιθυμίαις" "kaatapan"]
+   ["αὐτοῦ," "na"]],
+  13
+  [["μηδὲ" "saan met"]
+   ["παριστάνετε" "itedyo"]
+   ["τὰ" "dagiti"]
+   ["μέλη" "sanga"]
+   ["ὑμῶν" "yo"]
+   ["ὅπλα" "armas"]
+   ["ἀδικίας" "iti kinadakes"]
+   ["τῇ" "ti"]
+   ["ἁμαρτίᾳ," "basol"]
+   ["ἀλλὰ" "ngem"]
+   ["παραστήσατε" "itedyo"]
+   ["ἑαυτοὺς" "dagiti bagikayo"]
+   ["τῷ" "ti"]
+   ["θεῷ" "Dios"]
+   ["ὡσεὶ" "a kasla"]
+   ["ἐκ" "manipud kadagiti"]
+   ["νεκρῶν" "natay"]
+   ["ζῶντας" "agbiag"]
+   ["καὶ" "ken"]
+   ["τὰ" "dagiti"]
+   ["μέλη" "sanga"]
+   ["ὑμῶν" "yo"]
+   ["ὅπλα" "armas"]
+   ["δικαιοσύνης" "ti kinalinteg"]
+   ["τῷ" "ti"]
+   ["θεῷ·" "Dios"]],
+  14
+  [["ἁμαρτία" "ti basol"]
+   ["γὰρ" "ta"]
+   ["ὑμῶν" "yo"]
+   ["οὐ" "saan"]
+   ["κυριεύσει," "agturayanto"]
+   ["οὐ" "saan"]
+   ["γάρ" "ta"]
+   ["ἐστε" "dakayo"]
+   ["ὑπὸ" "babaen ti"]
+   ["νόμον" "linteg"]
+   ["ἀλλὰ" "ngem"]
+   ["ὑπὸ" "babaen ti"]
+   ["χάριν." "grasia"]],
+  15
+  [["Τί" "Ania"]
+   ["οὖν;" "ngarud"]
+   ["ἁμαρτήσωμεν" "agbasolkami koma"]
+   ["ὅτι" "ta"]
+   ["οὐκ" "saan"]
+   ["ἐσμὲν" "dakami"]
+   ["ὑπὸ" "babaen ti"]
+   ["νόμον" "linteg"]
+   ["ἀλλὰ" "ngem"]
+   ["ὑπὸ" "babaen ti"]
+   ["χάριν;" "grasia"]
+   ["μὴ" "saan"]
+   ["γένοιτο." "maysa koma"]],
+  16
+  [["οὐκ" "saan"]
+   ["οἴδατε" "ammonyoyo"]
+   ["ὅτι" "ta"]
+   ["ᾧ" "iti dayta"]
+   ["παριστάνετε" "itedyoyo"]
+   ["ἑαυτοὺς" "dagiti bagikayo"]
+   ["δούλους" "a adipen"]
+   ["εἰς" "iti"]
+   ["ὑπακοήν," "panagtalek"]
+   ["δοῦλοί" "dagiti adipen"]
+   ["ἐστε" "dakayo"]
+   ["ᾧ" "iti dayta"]
+   ["ὑπακούετε," "taleknyoyo"]
+   ["ἤτοι" "no kadi"]
+   ["ἁμαρτίας" "ti basol"]
+   ["εἰς" "iti"]
+   ["θάνατον" "patay"]
+   ["ἢ" "wenno"]
+   ["ὑπακοῆς" "ti panagtalek"]
+   ["εἰς" "iti"]
+   ["δικαιοσύνην;" "kinalinteg"]],
+  17
+  [["χάρις" "Grasia"]
+   ["δὲ" "ngem"]
+   ["τῷ" "ti"]
+   ["θεῷ" "Dios"]
+   ["ὅτι" "ta"]
+   ["ἦτε" "dakayo"]
+   ["δοῦλοι" "dagiti adipen"]
+   ["τῆς" "ti"]
+   ["ἁμαρτίας" "basol"]
+   ["ὑπηκούσατε" "taleknyoyo"]
+   ["δὲ" "ngem"]
+   ["ἐκ" "manipud iti"]
+   ["καρδίας" "puso"]
+   ["εἰς" "iti"]
+   ["ὃν" "dayta"]
+   ["παρεδόθητε" "innalayo"]
+   ["τύπον" "bilin"]
+   ["διδαχῆς," "ti panursuro"]],
+  18
+  [["ἐλευθερωθέντες" "nailiklikannakayo"]
+   ["δὲ" "ngem"]
+   ["ἀπὸ" "manipud iti"]
+   ["τῆς" "ti"]
+   ["ἁμαρτίας" "basol"]
+   ["ἐδουλώθητε" "nagbalinkayo nga adipen"]
+   ["τῇ" "ti"]
+   ["δικαιοσύνῃ·" "kinalinteg"]],
+  19
+  [["ἀνθρώπινον" "maipapan ti tao"]
+   ["λέγω" "saok"]
+   ["διὰ" "gapu iti"]
+   ["τὴν" "ti"]
+   ["ἀσθένειαν" "ina nga nakapsel"]
+   ["τῆς" "ti"]
+   ["σαρκὸς" "lasag"]
+   ["ὑμῶν." "yo"]
+   ["ὥσπερ" "kas iti"]
+   ["γὰρ" "ta"]
+   ["παρεστήσατε" "inayonyo"]
+   ["τὰ" "dagiti"]
+   ["μέλη" "sanga"]
+   ["ὑμῶν" "yo"]
+   ["δοῦλα" "a kas adipen"]
+   ["τῇ" "ti"]
+   ["ἀκαθαρσίᾳ" "kinarugit"]
+   ["καὶ" "ken"]
+   ["τῇ" "ti"]
+   ["ἀνομίᾳ" "panangbasol iti linteg"]
+   ["εἰς" "iti"]
+   ["τὴν" "ti"]
+   ["ἀνομίαν," "panangbasol iti linteg"]
+   ["οὕτως" "kastoy"]
+   ["νῦν" "ita"]
+   ["παραστήσατε" "itulongyo"]
+   ["τὰ" "dagiti"]
+   ["μέλη" "sanga"]
+   ["ὑμῶν" "yo"]
+   ["δοῦλα" "a kas adipen"]
+   ["τῇ" "ti"]
+   ["δικαιοσύνῃ" "kinalinteg"]
+   ["εἰς" "iti"]
+   ["ἁγιασμόν." "pananginasantuan"]],
+  20
+  [["ὅτε" "Idi"]
+   ["γὰρ" "ta"]
+   ["δοῦλοι" "adipen"]
+   ["ἦτε" "kayo"]
+   ["τῆς" "ti"]
+   ["ἁμαρτίας," "basol"]
+   ["ἐλεύθεροι" "nakaway"]
+   ["ἦτε" "kayo"]
+   ["τῇ" "iti"]
+   ["δικαιοσύνῃ." "kinalinteg"]],
+  21
+  [["τίνα" "Ania"]
+   ["οὖν" "ngarud"]
+   ["καρπὸν" "bunga"]
+   ["εἴχετε" "addaanyo"]
+   ["τότε" "idi"]
+   ["ἐφ'" "iti"]
+   ["οἷς" "daga"]
+   ["νῦν" "ita"]
+   ["ἐπαισχύνεσθε;" "makaiyawkayo"]
+   ["τὸ" "ti"]
+   ["γὰρ" "ta"]
+   ["τέλος" "udi"]
+   ["ἐκείνων" "dagiti daga"]
+   ["θάνατος." "patay"]],
+  22
+  [["νυνὶ" "Ita"]
+   ["δέ," "ngem"]
+   ["ἐλευθερωθέντες" "nawayanyo"]
+   ["ἀπὸ" "manipud iti"]
+   ["τῆς" "ti"]
+   ["ἁμαρτίας" "basol"]
+   ["δουλωθέντες" "naadipenkayo"]
+   ["δὲ" "ngem"]
+   ["τῷ" "ti"]
+   ["θεῷ," "Dios"]
+   ["ἔχετε" "addaanyo"]
+   ["τὸν" "ti"]
+   ["καρπὸν" "bunga"]
+   ["ὑμῶν" "yo"]
+   ["εἰς" "iti"]
+   ["ἁγιασμόν," "pananginasantuan"]
+   ["τὸ" "ti"]
+   ["δὲ" "ngem"]
+   ["τέλος" "udi"]
+   ["ζωὴν" "biag"]
+   ["αἰώνιον." "agnanayon"]],
+  23
+  [["τὰ" "Dagiti"]
+   ["γὰρ" "ta"]
+   ["ὀψώνια" "sweldo"]
+   ["τῆς" "ti"]
+   ["ἁμαρτίας" "basol"]
+   ["θάνατος," "patay"]
+   ["τὸ" "ti"]
+   ["δὲ" "ngem"]
+   ["χάρισμα" "regalo"]
+   ["τοῦ" "ti"]
+   ["θεοῦ" "Dios"]
+   ["ζωὴ" "biag"]
+   ["αἰώνιος" "agnanayon"]
+   ["ἐν" "iti"]
+   ["Χριστῷ" "Kristo"]
+   ["Ἰησοῦ" "Jesus"]
+   ["τῷ" "ti"]
+   ["κυρίῳ" "Apo"]
+   ["ἡμῶν." "tayo"]]}}
